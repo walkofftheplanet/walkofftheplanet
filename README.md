@@ -36,19 +36,19 @@ Things I build on the side.
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,swift,go" height="44" alt="Python, TypeScript, JavaScript, Swift, Go" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,swift,dart,go,rust,c,cpp,ruby" height="44" alt="Python, TypeScript, JavaScript, Java, Kotlin, Swift, Dart, Go, Rust, C, C++, Ruby" />
 
 **AI and data**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,postgres,supabase" height="44" alt="PyTorch, TensorFlow, PostgreSQL, Supabase" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,postgres,supabase,rabbitmq" height="44" alt="PyTorch, TensorFlow, PostgreSQL, Supabase, RabbitMQ" />
 
 **Web and apps**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,flask" height="44" alt="React, Next.js, Node.js, Tailwind CSS, Flask" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nodejs,tailwind,flask,rails,flutter" height="44" alt="React, Next.js, Vue, Node.js, Tailwind CSS, Flask, Ruby on Rails, Flutter" />
 
 **Infra**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel" height="44" alt="AWS, Docker, Kubernetes, Vercel" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,vercel,githubactions" height="44" alt="AWS, Google Cloud, Azure, Docker, Kubernetes, Vercel, GitHub Actions" />
 
 ## Writing
 
