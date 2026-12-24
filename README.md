@@ -66,6 +66,12 @@ Things I build on the side.
 
 <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,nginx,vercel,githubactions" height="44" alt="AWS, Google Cloud, Azure, Docker, Kubernetes, Nginx, Vercel, GitHub Actions" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="44" alt="Apache" />
 
+## Contributions
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=walkofftheplanet&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
 ## Writing
 
 I write [Tech Couture Insights](https://techcoutureinsights.substack.com), on where technology meets fashion and commerce.
