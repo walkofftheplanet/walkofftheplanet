@@ -38,9 +38,25 @@ Things I build on the side.
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,java,kotlin,swift,dart,go,rust,c,cpp,ruby" height="44" alt="Python, TypeScript, JavaScript, Java, Kotlin, Swift, Dart, Go, Rust, C, C++, Ruby" />
 
-**AI and data**
+**AI and ML**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,postgres,supabase,rabbitmq" height="44" alt="PyTorch, TensorFlow, PostgreSQL, Supabase, RabbitMQ" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow" height="44" alt="PyTorch, TensorFlow" />
+
+**RAG frameworks**
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="30" alt="LangChain" /> <img src="https://img.shields.io/badge/LlamaIndex-7C3AED?style=for-the-badge" height="30" alt="LlamaIndex" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" height="30" alt="LangGraph" />
+
+**Vector databases**
+
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" height="30" alt="Pinecone" /> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" height="30" alt="Qdrant" /> <img src="https://img.shields.io/badge/Weaviate-00A142?style=for-the-badge" height="30" alt="Weaviate" /> <img src="https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge&logo=milvus&logoColor=white" height="30" alt="Milvus" /> <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" height="30" alt="pgvector" /> <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" height="30" alt="FAISS" />
+
+**Optimization**
+
+<img src="https://img.shields.io/badge/Optuna-0B4F9E?style=for-the-badge" height="30" alt="Optuna" /> <img src="https://img.shields.io/badge/OR--Tools-4285F4?style=for-the-badge&logo=google&logoColor=white" height="30" alt="OR-Tools" /> <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" height="30" alt="ONNX" />
+
+**Data and messaging**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,kafka,rabbitmq" height="44" alt="PostgreSQL, MongoDB, Supabase, Kafka, RabbitMQ" />
 
 **Web and apps**
 
@@ -48,7 +64,7 @@ Things I build on the side.
 
 **Infra**
 
-<img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,vercel,githubactions" height="44" alt="AWS, Google Cloud, Azure, Docker, Kubernetes, Vercel, GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,nginx,vercel,githubactions" height="44" alt="AWS, Google Cloud, Azure, Docker, Kubernetes, Nginx, Vercel, GitHub Actions" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="44" alt="Apache" />
 
 ## Writing
 
