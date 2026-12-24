@@ -32,6 +32,24 @@ Things I build on the side.
 | **[Calida](https://walkofftheplanet.com/labs/calida/)** | Free film camera for iPhone |
 | **[Brightpip](https://walkofftheplanet.com)** | Learn AI in five minutes a day |
 
+## Tech stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,swift,go" height="44" alt="Python, TypeScript, JavaScript, Swift, Go" />
+
+**AI and data**
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,postgres,supabase" height="44" alt="PyTorch, TensorFlow, PostgreSQL, Supabase" />
+
+**Web and apps**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,flask" height="44" alt="React, Next.js, Node.js, Tailwind CSS, Flask" />
+
+**Infra**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,vercel" height="44" alt="AWS, Docker, Kubernetes, Vercel" />
+
 ## Writing
 
 I write [Tech Couture Insights](https://techcoutureinsights.substack.com), on where technology meets fashion and commerce.
